@@ -22,6 +22,12 @@ Four-direction movement, dash animations and a three-hit attack sequence, with s
 
 [Dash preview](media/samurai-dash.gif) · [Three-hit combo](media/three-hit-combo.gif) · [Counter Strike sequence](media/counter-strike.gif) · [Animation overview](media/samurai-animation-overview.png)
 
+### Dash Strike — directional animation study
+
+A side-by-side preview of the forward leap, landing attack and impact VFX in two directions. The GIF shows an intermediate animation review, not recorded gameplay.
+
+![Dash Strike directional animation comparison](media/dash-strike-directional-preview.gif)
+
 ### Enemy animation studies
 
 False Smile and Blood Bud are enemy concepts with directional animation sets. These studies explore readable silhouettes, attack anticipation and enemy-specific effects.
@@ -43,14 +49,6 @@ False Smile and Blood Bud are enemy concepts with directional animation sets. Th
 An experimental map layout for a 2D world, exploring terrain regions, routes, water and collision layers. The image is a map preview rather than an in-engine gameplay capture.
 
 <img src="media/terrain-map-preview.png" width="540" alt="Tile-based world map preview">
-
-## Dark Slash — Unity 2D prototype
-
-An earlier prototype exploring character movement, jumping, dashing, enemy interactions and a three-stage attack combo. The available screenshots show the prototype's menu and level-route interface.
-
-| Main menu | Level route |
-| :---: | :---: |
-| <img src="media/dark-slash-menu.jpg" width="320" alt="Dark Slash prototype main menu"> | <img src="media/dark-slash-level-map.jpg" width="320" alt="Dark Slash level route interface"> |
 
 ## About this repository
 
